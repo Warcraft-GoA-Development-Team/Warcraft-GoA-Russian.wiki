@@ -1,1 +1,1 @@
-If you're looking for wikis, they're not here! They are located [Here](https://discordapp.com/api/webhooks/580830711251075072/71Yl-iaQUzptZ-SLUmiuQyBqEBFdrKPcvQGdtvYqzM0EPW92-mT_Y8Frw155CuwdPEsI/github)!
+If you're looking for wikis, they're not here! They are located [Here](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki)!
